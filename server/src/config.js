@@ -22,5 +22,5 @@ module.exports = {
     publicUrl,
     // Nội dung mã QR của một bàn, ví dụ http://192.168.1.5:3000/order/?token=K8SY3Y
     // Camera điện thoại quét là mở trang gọi món; app Android cũng đọc được link này.
-    orderUrl: (token) => '${publicUrl}/order/?token=${token}',
+    orderUrl: (token) => `${publicUrl}/order/?token=${token}`,
 };

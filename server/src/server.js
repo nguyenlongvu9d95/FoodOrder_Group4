@@ -19,6 +19,9 @@ app.use('/api/staff', require('./routes/staff'));
 app.use('/api/tables', require('./routes/tables'));
 app.use('/api/categories', require('./routes/categories'));
 app.use('/api/foods', require('./routes/foods'));
+app.use('/api/orders', require('./routes/orders'));
+app.use('/api/kitchen', requireStaff, require('./routes/kitchen'));
+app.use('/api/stats', requireStaff, require('./routes/stats'));
 
 app.use('/api', (req, res) => res.status(404).json({ message: 'API không tồn tại' }));
 
