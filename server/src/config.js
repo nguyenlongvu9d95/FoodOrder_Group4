@@ -13,7 +13,7 @@ function lanAddress() {
 }
 
 // Địa chỉ mà điện thoại dùng để vào server:
-const publicUrl = (process.env.PUBLIC_URL || 'http://${lanAddress()}:${port}').replace(/\/+$/, '');
+const publicUrl = (process.env.PUBLIC_URL || `http://${lanAddress()}:${port}`).replace(/\/+$/, '');
 
 module.exports = {
     port,

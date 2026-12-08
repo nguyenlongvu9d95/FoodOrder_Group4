@@ -22,6 +22,7 @@ function cardHtml(table) {
             <img src="${table.qrImage}" alt="Mã QR ${escapeHtml(table.name)}">
             <p class="qr-caption">Mở camera điện thoại hoặc app quán để quét mã gọi món</p>
             <p class="qr-code">Mã bàn: <b>${table.token}</b></p>
+            <p class="qr-url">${escapeHtml(table.qrText)}</p>
             <button class="btn danger small no-print" data-id="${table.id}" data-name="${escapeHtml(table.name)}">Xóa bàn</button>
         </article>`;
 }
