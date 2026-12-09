@@ -7,8 +7,7 @@
     <string name="scan_qr">Quét mã QR tại bàn</string>
     <string name="enter_code">Nhập mã bàn</string>
     <string name="staff_mode">Dành cho nhân viên</string>
-    <string name="server_settings">Máy chủ</string>
-
+    
     <!-- Tab của khách -->
     <string name="tab_menu">Thực đơn</string>
     <string name="tab_cart">Giỏ hàng</string>
