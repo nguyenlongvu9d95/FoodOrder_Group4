@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Phở Cổ Truyền</string>
 
-    <!-- Màn mở đầu -->
+    <!-- Màn quét QR -->
     <string name="welcome_subtitle">Quét mã QR dán trên bàn để xem thực đơn và gọi món ngay tại chỗ</string>
     <string name="scan_qr">Quét mã QR tại bàn</string>
     <string name="enter_code">Nhập mã bàn</string>
