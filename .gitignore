@@ -13,3 +13,6 @@ android/.idea/
 
 # File APK do build-apk tạo ra để điện thoại tải về
 server/public/download/
+
+# File hướng dẫn
+HUONGDAN.md
