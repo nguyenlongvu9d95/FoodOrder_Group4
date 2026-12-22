@@ -12,7 +12,7 @@ async function query(text, params = []) {
     return result.rows;
 }
 
-// Chạy nhiều câu sql trogn 1 transaction(phiên):lỗi ở đâu thì hoàn tác tất cả
+// Chạy nhiều câu sql trong 1 transaction(phiên):lỗi ở đâu thì hoàn tác tất cả
 async function transaction(work) {
     const client = await pool.connect();
     try {

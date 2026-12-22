@@ -10,7 +10,7 @@ const FOOD_COLUMNS = `f.id, f.name, f.description, f.price,
                     f.image_url AS "imageUrl", f.is_available AS "isAvailable",
                     f.category_id AS "categoryId", c.name AS "categoryName"`;
 
-//GET /api/foods?keyword=pho&categoryId=1  -> danh sách + tìm kiếm (không phân biệt dấu)
+//GET /api/foods?keyword=pho&categoryId=1  -> danh sách + tìm kiếm
 router.get('/', async (req, res) => {
     const conditions = [];
     const params = [];

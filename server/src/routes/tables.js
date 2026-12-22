@@ -28,7 +28,7 @@ router.get('/verify', async (req, res) => {
 // Các API bên dưới chỉ dành cho nhân viên
 router.use(requireStaff);
 
-//GET /api/tables  -> danh sách bàn kèm ảnh QR (dùng cho trang in mã QR)
+//GET /api/tables  -> danh sách bàn kèm ảnh QR 
 router.get('/', async (req, res) => {
     const tables = await query('SELECT id, name, qr_token AS token FROM dining_tables ORDER BY id');
     for (const table of tables) {
