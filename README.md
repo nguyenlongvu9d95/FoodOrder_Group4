@@ -63,3 +63,15 @@ FoodOrder/
     ├── build-apk.bat / .sh
     └── app/src/main/          java/com/example/foodorder/ (data, ui, util), res/
 ```
+
+## Deploy nhẹ lên webserver
+- Nhóm lựa chọn đưa lên web bằng cloudflare đơn giản để demo thuận lợi, vì vấn đề hiện tại dự án chỉ chạy đc local tức chỉ có điện thoại nào cùng ip mạng với máy tính (tức server) thì mới đặt món đc. Do đó nhóm dùng đường hầm tunnel cloudflare để bất kì điện thoại nào dù mạng gì wifi, 3g, 4g đều có thể quét QR và đặt món ăn bình thường 
+- B1: Trên máy server tải file cloudflare-window-amd64.exe từ mục Release tại mã nguồn mở github của cloudflare  `https://github.com/cloudflare/cloudflared`
+
+- B2: Chạy 1 terminal riêng song song với terminal chạy npm start trỏ đến file .exe đó đường dẫn tùy máy (ví dụ máy em `D:\DevTools\cloudflare\cloudflared.exe tunnel --url http://localhost:3000`)
+
+- B3: Sau đó nó sẽ tạo ra 1 đường dẫn như sau `https://journey-islamic-phrase-resumes.trycloudflare.com` (thay đổi sau mỗi lần chạy nên là lúc demo chúng em sẽ phải mở trước) và phải dán đường đẫn này vào PUBLIC_URL=....... trong .env để nhận diện trang 
+
+- B4: chạy server và đã có thể truy cập từ nhiều thiết bị khác nhau với mạng khác nhau
+
+-> Đây chỉ là giải pháp tạm thời, trong tương lai nếu sử dụng thực tế em sẽ phải chọn 1 phương án khác sử dụng toàn thời gian, tiện lợi hơn

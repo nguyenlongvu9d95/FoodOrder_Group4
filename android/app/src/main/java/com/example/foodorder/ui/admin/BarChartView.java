@@ -59,7 +59,7 @@ public class BarChartView extends View {
         int count = values.size();
         if (count == 0) return;
 
-        float labelSpace = 20 * density;  // chỗ ghi ngày bên dưới
+        float labelSpace = 20 * density;  // chỗ ghi ngày 
         float valueSpace = 18 * density;  // chỗ ghi số tiền bên trên cột
         float left = getPaddingLeft();
         float right = getWidth() - getPaddingRight();
@@ -73,7 +73,6 @@ public class BarChartView extends View {
         float barWidth = slot * 0.6f;
         canvas.drawLine(left, bottom, right, bottom, axisPaint);
 
-        // 30 ngày thì cột rất hẹp: chỉ ghi nhãn cách vài ngày một lần, không ghi số tiền
         int labelStep = count > 10 ? (int) Math.ceil(count / 6.0) : 1;
         boolean showValues = count <= 10;
 

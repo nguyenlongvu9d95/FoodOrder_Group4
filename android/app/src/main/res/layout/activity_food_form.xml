@@ -92,9 +92,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:hint="@string/food_image_url"
-                app:helperText="@string/food_image_help"
-                app:helperTextEnabled="true">
+                android:hint="@string/food_image_url">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/image_input"

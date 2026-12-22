@@ -17,7 +17,6 @@ public final class Session {
 
     /**
      * Địa chỉ server lúc chưa quét QR. Lần đầu quét mã QR trên bàn (http://192.168.1.5:3000/order/?token=...),
-     * app tự lưu địa chỉ thật lấy từ link. Muốn đổi bằng tay thì bấm nút "Máy chủ" ở màn hình đầu.
      */
     public static final String DEFAULT_SERVER_URL = "http://localhost:3000/";
 

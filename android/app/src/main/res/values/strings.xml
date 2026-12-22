@@ -43,7 +43,6 @@
     <string name="food_price">Giá</string>
     <string name="food_description">Mô tả</string>
     <string name="food_image_url">Link ảnh (không bắt buộc)</string>
-    <string name="food_image_help">Link ảnh trên mạng, hoặc /images/ten-anh.jpg nếu ảnh nằm trong thư mục server/public/images</string>
     <string name="food_available">Đang bán (tắt khi hết món)</string>
     <string name="save_food">Lưu món</string>
     <string name="range_today">Hôm nay</string>
