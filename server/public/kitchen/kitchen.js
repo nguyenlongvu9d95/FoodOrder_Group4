@@ -62,9 +62,15 @@ function cardHtml(order) {
                 <span class="meta">#${order.id} · ${timeAgo(order.createdAt)}</span>
             </div>
             <ul class="items">${items}</ul>
+            <p class="total">Tổng tiền: <b>${money(order.totalAmount)}</b></p>
             ${note}${kitchenNote}
             <div class="actions">${actionsHtml(order)}</div>
         </article>`;
+}
+
+// 45000 -> "45.000đ"
+function money(value) {
+    return `${Number(value).toLocaleString('vi-VN')}đ`;
 }
 
 // Nút bấm tùy theo trạng thái đơn
